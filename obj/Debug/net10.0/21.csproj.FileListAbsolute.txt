@@ -1,0 +1,14 @@
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\obj\Debug\net10.0\21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\obj\Debug\net10.0\21.AssemblyInfoInputs.cache
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\obj\Debug\net10.0\21.AssemblyInfo.cs
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\obj\Debug\net10.0\21.csproj.CoreCompileInputs.cache
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\bin\Debug\net10.0\21.exe
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\bin\Debug\net10.0\21.deps.json
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\bin\Debug\net10.0\21.runtimeconfig.json
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\bin\Debug\net10.0\21.dll
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\bin\Debug\net10.0\21.pdb
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\obj\Debug\net10.0\21.dll
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\obj\Debug\net10.0\refint\21.dll
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\obj\Debug\net10.0\21.pdb
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\obj\Debug\net10.0\21.genruntimeconfig.cache
+C:\Users\anton\Documents\Freecodecamp\CsharpProjects\21\obj\Debug\net10.0\ref\21.dll
